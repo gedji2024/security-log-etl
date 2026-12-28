@@ -1,0 +1,9 @@
+{
+  "failed_login_lines": 198019,
+  "failed_logins": 345063,
+  "addresses_seen": 1267,
+  "bursts": 372,
+  "burst_addresses": 131,
+  "bursts_followed_by_success": 0,
+  "burst_query_seconds": 3.496517646999564
+}

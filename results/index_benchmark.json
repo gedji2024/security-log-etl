@@ -1,0 +1,107 @@
+{
+  "runs_per_query": 15,
+  "before": {
+    "failed logins per address, one day": {
+      "rows": 85,
+      "median_ms": 52.35368400008156,
+      "low_ms": 51.93824700018013,
+      "high_ms": 54.23063099988212,
+      "logical_reads": 5270,
+      "fact_table_access": [
+        "Clustered Index Seek on pk_fact_log_event"
+      ]
+    },
+    "log history of one address": {
+      "rows": 10,
+      "median_ms": 75.13674399979209,
+      "low_ms": 47.521924999273324,
+      "high_ms": 75.62024800063227,
+      "logical_reads": 5640,
+      "fact_table_access": [
+        "Clustered Index Scan on pk_fact_log_event"
+      ]
+    },
+    "flows of one host, 10 minutes": {
+      "rows": 7191,
+      "median_ms": 62.63739099995291,
+      "low_ms": 57.786241000030714,
+      "high_ms": 65.59747599931143,
+      "logical_reads": 15928,
+      "fact_table_access": [
+        "Clustered Index Scan on pk_fact_net_flow"
+      ]
+    },
+    "failed logins per day, all sources": {
+      "rows": 201,
+      "median_ms": 82.6291579996905,
+      "low_ms": 82.289220000348,
+      "high_ms": 83.74554200054263,
+      "logical_reads": 5643,
+      "fact_table_access": [
+        "Clustered Index Scan on pk_fact_log_event"
+      ]
+    }
+  },
+  "after": {
+    "failed logins per address, one day": {
+      "rows": 85,
+      "median_ms": 1.1986979998255265,
+      "low_ms": 1.1871599999722093,
+      "high_ms": 1.2238810004419065,
+      "logical_reads": 241,
+      "fact_table_access": [
+        "Index Seek on ix_log_type_time"
+      ]
+    },
+    "log history of one address": {
+      "rows": 10,
+      "median_ms": 0.20904499979224056,
+      "low_ms": 0.20346299970697146,
+      "high_ms": 0.2568930003690184,
+      "logical_reads": 6,
+      "fact_table_access": [
+        "Index Seek on ix_log_host_time"
+      ]
+    },
+    "flows of one host, 10 minutes": {
+      "rows": 7191,
+      "median_ms": 22.864990999551082,
+      "low_ms": 22.747780999452516,
+      "high_ms": 23.312223000175436,
+      "logical_reads": 54,
+      "fact_table_access": [
+        "Index Seek on ix_flow_src_time"
+      ]
+    },
+    "failed logins per day, all sources": {
+      "rows": 201,
+      "median_ms": 83.3652000001166,
+      "low_ms": 82.76550400023552,
+      "high_ms": 84.45574999950622,
+      "logical_reads": 5643,
+      "fact_table_access": [
+        "Clustered Index Scan on pk_fact_log_event"
+      ]
+    }
+  },
+  "build_seconds": 1.7482794860006834,
+  "size_mb": {
+    "clustered": 165.96875,
+    "nonclustered": 114.0625
+  },
+  "load_cost": {
+    "source": "ctu46",
+    "seconds": {
+      "without_indexes": [
+        8.476707357000123,
+        8.28310917500039,
+        8.56651143199997
+      ],
+      "with_indexes": [
+        9.451655285000015,
+        9.313180997000018,
+        9.473628571999143
+      ]
+    }
+  }
+}

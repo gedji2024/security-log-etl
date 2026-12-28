@@ -1,0 +1,392 @@
+{
+  "seconds": {
+    "openssh": 33.60291145299925,
+    "linux": 1.085050403000423,
+    "apache": 3.247049202999733,
+    "ctu46": 8.599943459000315,
+    "ctu47": 40.33396999599972,
+    "ctu48": 8.432492142999763,
+    "ctu52": 7.9754155760001595,
+    "ctu53": 24.542128789000344
+  },
+  "reconciliation": [
+    {
+      "source": "openssh",
+      "file_lines": 655147,
+      "facts": 655147,
+      "rejected": 0,
+      "difference": 0
+    },
+    {
+      "source": "linux",
+      "file_lines": 25567,
+      "facts": 25567,
+      "rejected": 0,
+      "difference": 0
+    },
+    {
+      "source": "apache",
+      "file_lines": 56482,
+      "facts": 52004,
+      "rejected": 4478,
+      "difference": 0
+    },
+    {
+      "source": "ctu46",
+      "file_lines": 129833,
+      "facts": 129832,
+      "rejected": 1,
+      "difference": 0
+    },
+    {
+      "source": "ctu47",
+      "file_lines": 558920,
+      "facts": 558919,
+      "rejected": 1,
+      "difference": 0
+    },
+    {
+      "source": "ctu48",
+      "file_lines": 114078,
+      "facts": 114077,
+      "rejected": 1,
+      "difference": 0
+    },
+    {
+      "source": "ctu52",
+      "file_lines": 107252,
+      "facts": 107251,
+      "rejected": 1,
+      "difference": 0
+    },
+    {
+      "source": "ctu53",
+      "file_lines": 325472,
+      "facts": 325471,
+      "rejected": 1,
+      "difference": 0
+    }
+  ],
+  "checks": [
+    {
+      "source": "apache",
+      "check": "event time earlier than previous line",
+      "failed_rows": 190,
+      "total_rows": 56482,
+      "max_failed_pct": 1.0,
+      "passed": true
+    },
+    {
+      "source": "apache",
+      "check": "failed login without user or host",
+      "failed_rows": 0,
+      "total_rows": 56482,
+      "max_failed_pct": 1.0,
+      "passed": true
+    },
+    {
+      "source": "apache",
+      "check": "impossible numeric value",
+      "failed_rows": 0,
+      "total_rows": 56482,
+      "max_failed_pct": 0.0,
+      "passed": true
+    },
+    {
+      "source": "apache",
+      "check": "lines = facts + rejects",
+      "failed_rows": 0,
+      "total_rows": 56482,
+      "max_failed_pct": 0.0,
+      "passed": true
+    },
+    {
+      "source": "apache",
+      "check": "rejected lines",
+      "failed_rows": 4478,
+      "total_rows": 56482,
+      "max_failed_pct": 1.0,
+      "passed": false
+    },
+    {
+      "source": "ctu46",
+      "check": "event time earlier than previous line",
+      "failed_rows": 0,
+      "total_rows": 129833,
+      "max_failed_pct": 1.0,
+      "passed": true
+    },
+    {
+      "source": "ctu46",
+      "check": "flow without a port",
+      "failed_rows": 950,
+      "total_rows": 129833,
+      "max_failed_pct": 1.0,
+      "passed": true
+    },
+    {
+      "source": "ctu46",
+      "check": "impossible numeric value",
+      "failed_rows": 0,
+      "total_rows": 129833,
+      "max_failed_pct": 0.0,
+      "passed": true
+    },
+    {
+      "source": "ctu46",
+      "check": "lines = facts + rejects",
+      "failed_rows": 0,
+      "total_rows": 129833,
+      "max_failed_pct": 0.0,
+      "passed": true
+    },
+    {
+      "source": "ctu46",
+      "check": "rejected lines",
+      "failed_rows": 1,
+      "total_rows": 129833,
+      "max_failed_pct": 1.0,
+      "passed": true
+    },
+    {
+      "source": "ctu47",
+      "check": "event time earlier than previous line",
+      "failed_rows": 0,
+      "total_rows": 558920,
+      "max_failed_pct": 1.0,
+      "passed": true
+    },
+    {
+      "source": "ctu47",
+      "check": "flow without a port",
+      "failed_rows": 4433,
+      "total_rows": 558920,
+      "max_failed_pct": 1.0,
+      "passed": true
+    },
+    {
+      "source": "ctu47",
+      "check": "impossible numeric value",
+      "failed_rows": 7,
+      "total_rows": 558920,
+      "max_failed_pct": 0.0,
+      "passed": false
+    },
+    {
+      "source": "ctu47",
+      "check": "lines = facts + rejects",
+      "failed_rows": 0,
+      "total_rows": 558920,
+      "max_failed_pct": 0.0,
+      "passed": true
+    },
+    {
+      "source": "ctu47",
+      "check": "rejected lines",
+      "failed_rows": 1,
+      "total_rows": 558920,
+      "max_failed_pct": 1.0,
+      "passed": true
+    },
+    {
+      "source": "ctu48",
+      "check": "event time earlier than previous line",
+      "failed_rows": 0,
+      "total_rows": 114078,
+      "max_failed_pct": 1.0,
+      "passed": true
+    },
+    {
+      "source": "ctu48",
+      "check": "flow without a port",
+      "failed_rows": 881,
+      "total_rows": 114078,
+      "max_failed_pct": 1.0,
+      "passed": true
+    },
+    {
+      "source": "ctu48",
+      "check": "impossible numeric value",
+      "failed_rows": 0,
+      "total_rows": 114078,
+      "max_failed_pct": 0.0,
+      "passed": true
+    },
+    {
+      "source": "ctu48",
+      "check": "lines = facts + rejects",
+      "failed_rows": 0,
+      "total_rows": 114078,
+      "max_failed_pct": 0.0,
+      "passed": true
+    },
+    {
+      "source": "ctu48",
+      "check": "rejected lines",
+      "failed_rows": 1,
+      "total_rows": 114078,
+      "max_failed_pct": 1.0,
+      "passed": true
+    },
+    {
+      "source": "ctu52",
+      "check": "event time earlier than previous line",
+      "failed_rows": 0,
+      "total_rows": 107252,
+      "max_failed_pct": 1.0,
+      "passed": true
+    },
+    {
+      "source": "ctu52",
+      "check": "flow without a port",
+      "failed_rows": 8221,
+      "total_rows": 107252,
+      "max_failed_pct": 1.0,
+      "passed": false
+    },
+    {
+      "source": "ctu52",
+      "check": "impossible numeric value",
+      "failed_rows": 0,
+      "total_rows": 107252,
+      "max_failed_pct": 0.0,
+      "passed": true
+    },
+    {
+      "source": "ctu52",
+      "check": "lines = facts + rejects",
+      "failed_rows": 0,
+      "total_rows": 107252,
+      "max_failed_pct": 0.0,
+      "passed": true
+    },
+    {
+      "source": "ctu52",
+      "check": "rejected lines",
+      "failed_rows": 1,
+      "total_rows": 107252,
+      "max_failed_pct": 1.0,
+      "passed": true
+    },
+    {
+      "source": "ctu53",
+      "check": "event time earlier than previous line",
+      "failed_rows": 0,
+      "total_rows": 325472,
+      "max_failed_pct": 1.0,
+      "passed": true
+    },
+    {
+      "source": "ctu53",
+      "check": "flow without a port",
+      "failed_rows": 2153,
+      "total_rows": 325472,
+      "max_failed_pct": 1.0,
+      "passed": true
+    },
+    {
+      "source": "ctu53",
+      "check": "impossible numeric value",
+      "failed_rows": 0,
+      "total_rows": 325472,
+      "max_failed_pct": 0.0,
+      "passed": true
+    },
+    {
+      "source": "ctu53",
+      "check": "lines = facts + rejects",
+      "failed_rows": 0,
+      "total_rows": 325472,
+      "max_failed_pct": 0.0,
+      "passed": true
+    },
+    {
+      "source": "ctu53",
+      "check": "rejected lines",
+      "failed_rows": 1,
+      "total_rows": 325472,
+      "max_failed_pct": 1.0,
+      "passed": true
+    },
+    {
+      "source": "linux",
+      "check": "event time earlier than previous line",
+      "failed_rows": 111,
+      "total_rows": 25567,
+      "max_failed_pct": 1.0,
+      "passed": true
+    },
+    {
+      "source": "linux",
+      "check": "failed login without user or host",
+      "failed_rows": 1041,
+      "total_rows": 25567,
+      "max_failed_pct": 1.0,
+      "passed": false
+    },
+    {
+      "source": "linux",
+      "check": "impossible numeric value",
+      "failed_rows": 0,
+      "total_rows": 25567,
+      "max_failed_pct": 0.0,
+      "passed": true
+    },
+    {
+      "source": "linux",
+      "check": "lines = facts + rejects",
+      "failed_rows": 0,
+      "total_rows": 25567,
+      "max_failed_pct": 0.0,
+      "passed": true
+    },
+    {
+      "source": "linux",
+      "check": "rejected lines",
+      "failed_rows": 0,
+      "total_rows": 25567,
+      "max_failed_pct": 1.0,
+      "passed": true
+    },
+    {
+      "source": "openssh",
+      "check": "event time earlier than previous line",
+      "failed_rows": 8,
+      "total_rows": 655147,
+      "max_failed_pct": 1.0,
+      "passed": true
+    },
+    {
+      "source": "openssh",
+      "check": "failed login without user or host",
+      "failed_rows": 13,
+      "total_rows": 655147,
+      "max_failed_pct": 1.0,
+      "passed": true
+    },
+    {
+      "source": "openssh",
+      "check": "impossible numeric value",
+      "failed_rows": 0,
+      "total_rows": 655147,
+      "max_failed_pct": 0.0,
+      "passed": true
+    },
+    {
+      "source": "openssh",
+      "check": "lines = facts + rejects",
+      "failed_rows": 0,
+      "total_rows": 655147,
+      "max_failed_pct": 0.0,
+      "passed": true
+    },
+    {
+      "source": "openssh",
+      "check": "rejected lines",
+      "failed_rows": 0,
+      "total_rows": 655147,
+      "max_failed_pct": 1.0,
+      "passed": true
+    }
+  ]
+}

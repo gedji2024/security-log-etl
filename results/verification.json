@@ -1,0 +1,79 @@
+{
+  "sources": [
+    "openssh",
+    "ctu46"
+  ],
+  "rerun": {
+    "lines_read": 0,
+    "rows_changed": 0,
+    "same_content": true
+  },
+  "rerun_after_losing_watermark": {
+    "lines_read": 784980,
+    "rows_changed": 0,
+    "same_content": true
+  },
+  "growing_file": {
+    "steps": [
+      {
+        "source": "openssh",
+        "file_fraction": 0.3,
+        "lines_read": 200252
+      },
+      {
+        "source": "openssh",
+        "file_fraction": 0.7,
+        "lines_read": 260497
+      },
+      {
+        "source": "openssh",
+        "file_fraction": 1.0,
+        "lines_read": 194398
+      },
+      {
+        "source": "ctu46",
+        "file_fraction": 0.3,
+        "lines_read": 38951
+      },
+      {
+        "source": "ctu46",
+        "file_fraction": 0.7,
+        "lines_read": 51968
+      },
+      {
+        "source": "ctu46",
+        "file_fraction": 1.0,
+        "lines_read": 38914
+      }
+    ],
+    "same_content": true
+  },
+  "kills": {
+    "count": 20,
+    "inconsistent_states": 0,
+    "lines_committed_after_each_kill": [
+      50000,
+      100000,
+      150000,
+      200000,
+      200000,
+      250000,
+      300000,
+      350000,
+      400000,
+      400000,
+      450000,
+      500000,
+      500000,
+      550000,
+      550000,
+      600000,
+      600000,
+      650000,
+      705147,
+      705147
+    ],
+    "same_content_after_resume": true,
+    "abandoned_runs": 20
+  }
+}

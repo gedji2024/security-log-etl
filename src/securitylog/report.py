@@ -38,9 +38,9 @@ def build() -> str:
 
     failed = [c for c in loads["checks"] if not c["passed"]]
     out += [f"Quality checks: {len(loads['checks']) - len(failed)} of {len(loads['checks'])} pass. Failed checks "
-            "are real properties of the data and are kept visible:", ""]
+            "come from the source files and are kept visible:", ""]
     out += [f"- {c['source']}, {c['check']}: {c['failed_rows']:,} of {c['total_rows']:,} "
-            f"({100 * c['failed_rows'] / c['total_rows']:.1f}%, limit {c['max_failed_pct']:g}%)" for c in failed]
+            f"({100 * c['failed_rows'] / c['total_rows']:.2g}%, limit {c['max_failed_pct']:g}%)" for c in failed]
 
     rerun, lost = check["rerun"], check["rerun_after_losing_watermark"]
     grow, kills = check["growing_file"], check["kills"]
@@ -75,7 +75,7 @@ def build() -> str:
             f"- {security['failed_logins']:,} failed logins in {security['failed_login_lines']:,} lines. Counting "
             f"lines and ignoring \"message repeated N times\" would miss {share:.0f}% of them.",
             f"- {security['bursts']} bursts (at least 20 failures in 5 minutes) from {security['burst_addresses']} "
-            f"addresses, out of {security['addresses_seen']} addresses seen; "
+            f"addresses, out of {security['addresses_seen']:,} addresses seen; "
             f"{security['bursts_followed_by_success']} followed by a successful login from the same address.",
             f"- The burst procedure takes {security['burst_query_seconds']:.1f} s on the full log."]
 
@@ -85,7 +85,7 @@ def build() -> str:
     names = {"unanswered_destinations": "Unanswered destinations (proposed rule)", "flows": "Number of flows (baseline)",
              "destinations": "Distinct destinations (baseline)", "src_bytes": "Bytes sent (baseline)"}
     for score, v in test["scores"].items():
-        out.append(f"| {names[score]} >= {v['threshold']:g} | " + " | ".join(
+        out.append(f"| {names[score]} >= {v['threshold']:,.0f} | " + " | ".join(
             interval(v[m]) for m in ["average_precision", "precision", "recall", "f1"]) + " |")
     chance = sum(s["random_average_precision"] for s in test["scenarios"].values()) / len(test["scenarios"])
     out += [f"| Random order | {chance:.3f} | | | |", "",

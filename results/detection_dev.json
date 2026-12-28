@@ -1,0 +1,180 @@
+{
+  "split": "dev",
+  "scores": {
+    "unanswered_destinations": {
+      "threshold": 5.0,
+      "average_precision": {
+        "value": 0.049372939371464926,
+        "low": 0.02095942337641964,
+        "high": 0.08053801792596561
+      },
+      "precision": {
+        "value": 0.07142857142857142,
+        "low": 0.030120481927710843,
+        "high": 0.10852713178294573
+      },
+      "recall": {
+        "value": 0.42857142857142855,
+        "low": 0.3333333333333333,
+        "high": 0.480833333333333
+      },
+      "f1": {
+        "value": 0.12244897959183673,
+        "low": 0.05555555555555555,
+        "high": 0.17582417582417584
+      }
+    },
+    "flows": {
+      "threshold": 3658.0,
+      "average_precision": {
+        "value": 0.11275691218770138,
+        "low": 0.012289200427532251,
+        "high": 0.5151030514565045
+      },
+      "precision": {
+        "value": 0.5,
+        "low": 0.0,
+        "high": 0.5
+      },
+      "recall": {
+        "value": 0.09090909090909091,
+        "low": 0.0,
+        "high": 0.5
+      },
+      "f1": {
+        "value": 0.15384615384615385,
+        "low": 0.0,
+        "high": 0.5
+      }
+    },
+    "destinations": {
+      "threshold": 11.0,
+      "average_precision": {
+        "value": 0.023121497598882493,
+        "low": 0.010092272134397165,
+        "high": 0.04065443791327118
+      },
+      "precision": {
+        "value": 0.027586206896551724,
+        "low": 0.009830772196519056,
+        "high": 0.04789272030651341
+      },
+      "recall": {
+        "value": 0.38095238095238093,
+        "low": 0.2777777777777778,
+        "high": 0.45
+      },
+      "f1": {
+        "value": 0.05144694533762058,
+        "low": 0.018917644059153495,
+        "high": 0.08589009761136761
+      }
+    },
+    "src_bytes": {
+      "threshold": 1797276.0,
+      "average_precision": {
+        "value": 0.12662484972627355,
+        "low": 0.026410318418869802,
+        "high": 0.4191747461535723
+      },
+      "precision": {
+        "value": 0.29166666666666663,
+        "low": 0.034482758620689655,
+        "high": 0.7918749999999989
+      },
+      "recall": {
+        "value": 0.2987012987012987,
+        "low": 0.05,
+        "high": 0.6
+      },
+      "f1": {
+        "value": 0.28321678321678323,
+        "low": 0.06451612903225806,
+        "high": 0.5385989010989004
+      }
+    }
+  },
+  "scenarios": {
+    "ctu46": {
+      "windows": 2587,
+      "botnet_windows": 21,
+      "infected_hosts": 1,
+      "random_average_precision": 0.008117510630073444,
+      "average_precision": {
+        "unanswered_destinations": 0.09201805842239838,
+        "flows": 0.024233459578455956,
+        "destinations": 0.04081130138804001,
+        "src_bytes": 0.08202736544363282
+      },
+      "at_threshold": {
+        "unanswered_destinations": {
+          "precision": 0.14285714285714285,
+          "recall": 0.8571428571428571,
+          "f1": 0.24489795918367346,
+          "false_alerts": 108.0
+        },
+        "flows": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alerts": 0.0
+        },
+        "destinations": {
+          "precision": 0.05517241379310345,
+          "recall": 0.7619047619047619,
+          "f1": 0.10289389067524116,
+          "false_alerts": 274.0
+        },
+        "src_bytes": {
+          "precision": 0.25,
+          "recall": 0.14285714285714285,
+          "f1": 0.18181818181818182,
+          "false_alerts": 9.0
+        }
+      }
+    },
+    "ctu52": {
+      "windows": 1703,
+      "botnet_windows": 11,
+      "infected_hosts": 3,
+      "random_average_precision": 0.0064591896652965355,
+      "average_precision": {
+        "unanswered_destinations": 0.006727820320531475,
+        "flows": 0.2012803647969468,
+        "destinations": 0.005431693809724974,
+        "src_bytes": 0.1712223340089143
+      },
+      "at_threshold": {
+        "unanswered_destinations": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alerts": 75.0
+        },
+        "flows": {
+          "precision": 1.0,
+          "recall": 0.18181818181818182,
+          "f1": 0.3076923076923077,
+          "false_alerts": 0.0
+        },
+        "destinations": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alerts": 183.0
+        },
+        "src_bytes": {
+          "precision": 0.3333333333333333,
+          "recall": 0.45454545454545453,
+          "f1": 0.38461538461538464,
+          "false_alerts": 10.0
+        }
+      }
+    }
+  },
+  "ap_difference_proposed_minus_flows": {
+    "value": -0.06338397281623645,
+    "low": -0.4638182234354905,
+    "high": 0.046622651960466645
+  }
+}

@@ -1,0 +1,19 @@
+[project]
+name = "security-log-etl"
+version = "0.1.0"
+description = "Personal project: load public security logs into a SQL Server star schema"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Georges Parfait Djimefo Kapen" }]
+dependencies = ["pymssql", "numpy"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["db: needs a running SQL Server"]
